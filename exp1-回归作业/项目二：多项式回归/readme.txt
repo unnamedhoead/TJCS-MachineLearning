@@ -1,0 +1,8 @@
+TEST1_0文件夹用于数据清洗。含有rawdata.csv，是选择的初始数据集，
+经过data.py运行后得到处理后的数据集data.csv
+
+TEST1文件夹用于实现单变量回归模型（冰淇淋销售数据集处理模型），
+ice_cream_selling_data.csv是清洗后的数据集，
+poly_regression_improved.py是优化后的梯度下降法预测模型，
+regression_future_guess.py是用于实现抽取分割数据集进行模型训练和预测的，
+ordinary_least_squares_KNN.py是使用最小二乘法和KNN回归方法模拟函数曲线的文件。

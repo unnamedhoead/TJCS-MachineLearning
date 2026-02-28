@@ -1,0 +1,8 @@
+cluster,size,percentage,segment_name,characteristics,recommendations
+0,2041,22.804469273743017,Financially Stable,"F1=0.19, F2=-0.51, F3=0.44, F4=0.08",Offer premium products
+1,610,6.815642458100559,Inactive Users & High Spenders,"F1=-0.52, F2=-0.10, F3=0.56, F4=-0.13",Target with activation campaigns; Offer premium products
+2,2274,25.40782122905028,Average Users,"F1=-0.08, F2=-0.34, F3=-0.01, F4=-0.28",Maintain current strategy
+3,646,7.217877094972066,Average Users,"F1=-0.30, F2=-0.13, F3=0.50, F4=0.48",Offer premium products
+4,950,10.614525139664805,Average Users,"F1=-0.40, F2=0.21, F3=-0.14, F4=0.02",Target with activation campaigns
+5,1407,15.720670391061454,High Spenders,"F1=-0.07, F2=-0.22, F3=0.65, F4=0.13",Offer premium products
+6,1022,11.418994413407821,Average Users,"F1=0.09, F2=-0.13, F3=0.19, F4=-0.04",Maintain current strategy
